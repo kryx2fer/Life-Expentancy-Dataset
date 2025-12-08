@@ -47,16 +47,16 @@ These patterns highlight the strong role of socioeconomic development, immunizat
 ### 2. Countries with highest and lowest average life expectancy (2000–2015)
 
 **Top 10 by average life expectancy:**  
-1. Japan — ~82.54 years  
-2. Sweden — ~82.52 years  
-3. Iceland — ~82.44 years  
-4. Switzerland — ~82.33 years  
-5. France — ~82.22 years  
-6. Italy — ~82.19 years  
-7. Spain — ~82.07 years  
-8. Australia — ~81.81 years  
-9. Norway — ~81.79 years  
-10. Canada — ~81.69 years  
+1. Japan — 82.54 years  
+2. Sweden — 82.52 years  
+3. Iceland — 82.44 years  
+4. Switzerland — 82.33 years  
+5. France — 82.22 years  
+6. Italy — 82.19 years  
+7. Spain — 82.07 years  
+8. Australia — 81.81 years  
+9. Norway — 81.79 years  
+10. Canada — 81.69 years  
 
 **Bottom countries:**  
 - Predominantly low-income and conflict-affected countries (many in Sub-Saharan Africa).  
@@ -110,8 +110,8 @@ These patterns highlight the strong role of socioeconomic development, immunizat
 ## Descriptive Results Summary
 
 - Average life expectancy: **M = 69.23 years** (range: 36.3–89.0).  
-- Highest averages: Japan (~82.54), Sweden (~82.52), Iceland (~82.44).  
-- Lowest averages: Low-income, conflict-affected countries (see Appendix A: bottom 10).  
+- Highest averages: Japan (82.54), Sweden (~82.52), Iceland (82.44).  
+- Lowest averages: Low-income, conflict-affected countries.  
 
 ## Correlation Summary
 
