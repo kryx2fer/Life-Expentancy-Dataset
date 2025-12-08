@@ -110,7 +110,7 @@ These patterns highlight the strong role of socioeconomic development, immunizat
 ## Descriptive Results Summary
 
 - Average life expectancy: **M = 69.23 years** (range: 36.3–89.0).  
-- Highest averages: Japan (82.54), Sweden (~82.52), Iceland (82.44).  
+- Highest averages: Japan (82.54), Sweden (82.52), Iceland (82.44).  
 - Lowest averages: Low-income, conflict-affected countries.  
 
 ## Correlation Summary
